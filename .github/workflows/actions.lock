@@ -7,6 +7,8 @@ workflows:
         - 'actions/cache@v4.3.0'
         - 'actions/checkout@v2.8.0'
         - 'actions/setup-java@v1.4.5'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v2.8.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/cache@v4.3.0':
